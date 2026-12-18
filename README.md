@@ -30,6 +30,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0946-validate-stack-sequences](https://github.com/Kaushalkumar869/Leetcode/tree/main/0946-validate-stack-sequences/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/Kaushalkumar869/Leetcode/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Kaushalkumar869/Leetcode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Kaushalkumar869/Leetcode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [1905-count-sub-islands](https://github.com/Kaushalkumar869/Leetcode/tree/main/1905-count-sub-islands/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kaushalkumar869/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Hash Table
@@ -72,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0876-middle-of-the-linked-list](https://github.com/Kaushalkumar869/Leetcode/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/Kaushalkumar869/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/Kaushalkumar869/Leetcode/tree/main/1768-merge-strings-alternately/) | Easy |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Kaushalkumar869/Leetcode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Kaushalkumar869/Leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -87,6 +89,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0217-contains-duplicate](https://github.com/Kaushalkumar869/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0229-majority-element-ii](https://github.com/Kaushalkumar869/Leetcode/tree/main/0229-majority-element-ii/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/Kaushalkumar869/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Kaushalkumar869/Leetcode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -179,6 +182,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0055-jump-game](https://github.com/Kaushalkumar869/Leetcode/tree/main/0055-jump-game/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Kaushalkumar869/Leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1877-minimize-maximum-pair-sum-in-array](https://github.com/Kaushalkumar869/Leetcode/tree/main/1877-minimize-maximum-pair-sum-in-array/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
